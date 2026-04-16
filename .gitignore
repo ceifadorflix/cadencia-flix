@@ -11,6 +11,17 @@ out-tsc
 # dependencies
 node_modules
 
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
 # IDEs and editors
 /.idea
 .project
